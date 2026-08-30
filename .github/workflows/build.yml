@@ -74,5 +74,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: H660GM-A-Firmware
-          path: |
-            bin/targets/econet/en7528/*
+          path: bin/targets/econet/en7528/**
+          retention-days: 180
